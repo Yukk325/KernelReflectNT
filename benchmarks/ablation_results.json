@@ -1,0 +1,65 @@
+{
+  "B1_totient5_ours_kernel": {
+    "ok": true,
+    "time_s": 29.967,
+    "timeout": false,
+    "axioms": "",
+    "tail": "'bench_b1_ours' does not depend on any axioms"
+  },
+  "B1_totient5_naive_decide": {
+    "ok": false,
+    "time_s": 28.626,
+    "timeout": false,
+    "axioms": "'bench_b1_naive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+    "tail": "NT\\benchmarks\\b1_totient5_naive_decide.lean:20:64: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\n'bench_b1_naive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  },
+  "B1_totient5_native_decide": {
+    "ok": true,
+    "time_s": 28.57,
+    "timeout": false,
+    "axioms": "'bench_b1_native' depends on axioms: [propext,",
+    "tail": "'bench_b1_native' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n bench_b1_native._native.native_decide.ax_1_1]"
+  },
+  "B2_rec_naive_k14": {
+    "ok": false,
+    "time_s": 27.857,
+    "timeout": false,
+    "axioms": "",
+    "tail": "c:\\Users\\28432\\Desktop\\哥猜\\KernelReflectNT\\benchmarks\\b2_rec_naive_k14.lean:7:2: error: No goals to be solved"
+  },
+  "B2_rec_naive_k18": {
+    "ok": false,
+    "time_s": 28.597,
+    "timeout": false,
+    "axioms": "",
+    "tail": "c:\\Users\\28432\\Desktop\\哥猜\\KernelReflectNT\\benchmarks\\b2_rec_naive_k18.lean:7:2: error: No goals to be solved"
+  },
+  "B2_rec_linear_k26": {
+    "ok": true,
+    "time_s": 28.733,
+    "timeout": false,
+    "axioms": "'bench_rec' depends on axioms: [propext]",
+    "tail": "'bench_rec' depends on axioms: [propext]"
+  },
+  "Full_Core": {
+    "ok": true,
+    "time_s": 29.53,
+    "timeout": false,
+    "axioms": "",
+    "tail": ""
+  },
+  "Full_TotientClassification": {
+    "ok": true,
+    "time_s": 34.705,
+    "timeout": false,
+    "axioms": "'KernelReflectNT.erdos411_totient_classification_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "tail": "'KernelReflectNT.erdos411_totient_classification_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Full_Card9TailBounds": {
+    "ok": true,
+    "time_s": 31.445,
+    "timeout": false,
+    "axioms": "'KernelReflectNT.p411_5n7_card9_r5_tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "tail": "'KernelReflectNT.p411_5n7_card9_r5_tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

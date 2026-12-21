@@ -1,0 +1,219 @@
+{
+  "exp_A_mechanism": [
+    {
+      "name": "totient_card5_kernel",
+      "exit_code": 0,
+      "wall_ms": 4710.43,
+      "type_checking_ms": 500.0,
+      "elaboration_ms": 524.0,
+      "tactic_execution_ms": 0.39,
+      "axioms": [],
+      "error": ""
+    },
+    {
+      "name": "totient_card5_native",
+      "exit_code": 0,
+      "wall_ms": 4584.73,
+      "type_checking_ms": 10.1,
+      "elaboration_ms": 28.7,
+      "tactic_execution_ms": 0.46,
+      "axioms": [
+        "bench._native.native_decide.ax_1_1"
+      ],
+      "error": ""
+    },
+    {
+      "name": "totient_card6_d14_kernel",
+      "exit_code": 0,
+      "wall_ms": 9469.15,
+      "type_checking_ms": 5210.0,
+      "elaboration_ms": 5230.0,
+      "tactic_execution_ms": 8.02,
+      "axioms": [],
+      "error": ""
+    },
+    {
+      "name": "totient_card6_d14_native",
+      "exit_code": 0,
+      "wall_ms": 4237.48,
+      "type_checking_ms": 4.27,
+      "elaboration_ms": 54.2,
+      "tactic_execution_ms": 0.6,
+      "axioms": [
+        "bench._native.native_decide.ax_1_1"
+      ],
+      "error": ""
+    },
+    {
+      "name": "es_100k_kernel",
+      "exit_code": 0,
+      "wall_ms": 8958.58,
+      "type_checking_ms": 17400.0,
+      "elaboration_ms": 4810.0,
+      "tactic_execution_ms": 2.45,
+      "axioms": [],
+      "error": ""
+    },
+    {
+      "name": "es_100k_native",
+      "exit_code": 0,
+      "wall_ms": 4162.72,
+      "type_checking_ms": 103.0,
+      "elaboration_ms": 47.2,
+      "tactic_execution_ms": 5.56,
+      "axioms": [
+        "c0._native.native_decide.ax_1_1",
+        "c1._native.native_decide.ax_1_1",
+        "c2._native.native_decide.ax_1_1",
+        "c3._native.native_decide.ax_1_1",
+        "c4._native.native_decide.ax_1_1"
+      ],
+      "error": ""
+    }
+  ],
+  "exp_B_depth": [
+    {
+      "name": "linear_16384_kernel",
+      "exit_code": 0,
+      "wall_ms": 8889.72,
+      "type_checking_ms": 4680.0,
+      "elaboration_ms": 18.9,
+      "tactic_execution_ms": 0.39,
+      "axioms": [],
+      "error": "",
+      "depth": "linear(16384)",
+      "leaves": 16384
+    },
+    {
+      "name": "tree_d6",
+      "exit_code": 0,
+      "wall_ms": 4354.79,
+      "type_checking_ms": 16.4,
+      "elaboration_ms": 30.6,
+      "tactic_execution_ms": 0.32,
+      "axioms": [],
+      "error": "",
+      "depth": 6,
+      "leaves": 64,
+      "us_per_leaf": 256.25
+    },
+    {
+      "name": "tree_d8",
+      "exit_code": 0,
+      "wall_ms": 4156.11,
+      "type_checking_ms": 48.9,
+      "elaboration_ms": 67.7,
+      "tactic_execution_ms": 1.48,
+      "axioms": [],
+      "error": "",
+      "depth": 8,
+      "leaves": 256,
+      "us_per_leaf": 191.02
+    },
+    {
+      "name": "tree_d10",
+      "exit_code": 0,
+      "wall_ms": 4341.0,
+      "type_checking_ms": 220.0,
+      "elaboration_ms": 235.0,
+      "tactic_execution_ms": 0.34,
+      "axioms": [],
+      "error": "",
+      "depth": 10,
+      "leaves": 1024,
+      "us_per_leaf": 214.84
+    },
+    {
+      "name": "tree_d12",
+      "exit_code": 0,
+      "wall_ms": 5154.06,
+      "type_checking_ms": 1080.0,
+      "elaboration_ms": 1100.0,
+      "tactic_execution_ms": 0.39,
+      "axioms": [],
+      "error": "",
+      "depth": 12,
+      "leaves": 4096,
+      "us_per_leaf": 263.67
+    },
+    {
+      "name": "tree_d14",
+      "exit_code": 0,
+      "wall_ms": 9217.13,
+      "type_checking_ms": 4890.0,
+      "elaboration_ms": 4910.0,
+      "tactic_execution_ms": 0.4,
+      "axioms": [],
+      "error": "",
+      "depth": 14,
+      "leaves": 16384,
+      "us_per_leaf": 298.46
+    }
+  ],
+  "exp_C_filter": [
+    {
+      "name": "filter_p19",
+      "exit_code": 0,
+      "wall_ms": 8601.31,
+      "type_checking_ms": 4430.0,
+      "elaboration_ms": 14.2,
+      "tactic_execution_ms": 0.41,
+      "axioms": [],
+      "error": "",
+      "p_max": 19,
+      "total_odd": 16384,
+      "survivors": 5606,
+      "true_primes": 2928,
+      "false_positives": 2678,
+      "fp_rate_pct": 47.77
+    },
+    {
+      "name": "filter_p29",
+      "exit_code": 0,
+      "wall_ms": 8815.71,
+      "type_checking_ms": 4630.0,
+      "elaboration_ms": 14.8,
+      "tactic_execution_ms": 0.37,
+      "axioms": [],
+      "error": "",
+      "p_max": 29,
+      "total_odd": 16384,
+      "survivors": 5178,
+      "true_primes": 2928,
+      "false_positives": 2250,
+      "fp_rate_pct": 43.45
+    },
+    {
+      "name": "filter_p37",
+      "exit_code": 0,
+      "wall_ms": 9108.77,
+      "type_checking_ms": 4900.0,
+      "elaboration_ms": 15.3,
+      "tactic_execution_ms": 0.36,
+      "axioms": [],
+      "error": "",
+      "p_max": 37,
+      "total_odd": 16384,
+      "survivors": 4884,
+      "true_primes": 2928,
+      "false_positives": 1956,
+      "fp_rate_pct": 40.05
+    },
+    {
+      "name": "filter_p53",
+      "exit_code": 0,
+      "wall_ms": 9543.51,
+      "type_checking_ms": 5450.0,
+      "elaboration_ms": 17.0,
+      "tactic_execution_ms": 0.38,
+      "axioms": [],
+      "error": "",
+      "p_max": 53,
+      "total_odd": 16384,
+      "survivors": 4490,
+      "true_primes": 2928,
+      "false_positives": 1562,
+      "fp_rate_pct": 34.79
+    }
+  ]
+}
